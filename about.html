@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en" dir="ltr">
 <head>
     <meta charset="UTF-8">
@@ -14,12 +14,15 @@
     <!-- Navbar -->
     <nav class="navbar">
         <div class="container flex-between">
-            <a href="index.html" class="brand" style="display: flex; align-items: center;">
-                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 10px;">
-                    <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path>
-                            <circle cx="12" cy="13" r="4"></circle>
+            <a href="index.html" class="brand" style="display: flex; align-items: center; text-decoration: none; gap: 8px;">
+                <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="var(--accent-primary, #C8A96A)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <path d="M14.31 8l5.74 9.94M9.69 8h11.48M7.38 12l5.74-9.94M9.69 16L3.95 6.06M14.31 16H2.83M16.62 12l-5.74 9.94"></path>
                 </svg>
-                Wedding Studio
+                <div style="display: flex; flex-direction: column; justify-content: center; line-height: 1;">
+                    <span style="font-family: 'Playfair Display', serif; font-weight: 700; font-size: 1.15rem; letter-spacing: 1.5px; text-transform: uppercase;">Wedding</span>
+                    <span style="font-family: 'Lora', serif; font-weight: 400; font-style: italic; font-size: 0.7rem; letter-spacing: 4px; color: var(--accent-primary, #C8A96A); margin-top: 3px;">STUDIO</span>
+                </div>
             </a>
                         <ul class="nav-links">
                 <li class="nav-dropdown">
@@ -42,8 +45,7 @@
                 <li><a href="contact.html" class="nav-link">Contact</a></li>
             </ul>
             <div class="nav-actions">
-                <button id="openEnquireModal" class="btn btn-secondary" style="padding: 0 1.5rem; height: 42px; font-size: 0.85rem;">Enquire</button>
-                <a href="login.html" class="btn btn-primary" style="padding: 0 1.5rem; height: 42px; font-size: 0.85rem;">Login</a>
+                <button id="openEnquireModal" class="btn btn-primary" style="padding: 0 1.5rem; height: 42px; font-size: 0.85rem;">Enquire</button>
                 <button id="darkModeToggle" class="icon-btn" aria-label="Toggle Dark Mode">
                     <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"></path></svg>
                 </button>
@@ -192,13 +194,16 @@
         <div class="container">
             <div class="footer-grid">
                 <div>
-                    <a href="index.html" class="footer-brand" style="display: flex; align-items: center;">
-                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 12px;">
-                            <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path>
-                            <circle cx="12" cy="13" r="4"></circle>
-                        </svg>
-                        Wedding Studio
-                    </a>
+                    <a href="index.html" class="footer-brand" style="display: flex; align-items: center; text-decoration: none; gap: 8px;">
+                <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="var(--accent-primary, #C8A96A)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <path d="M14.31 8l5.74 9.94M9.69 8h11.48M7.38 12l5.74-9.94M9.69 16L3.95 6.06M14.31 16H2.83M16.62 12l-5.74 9.94"></path>
+                </svg>
+                <div style="display: flex; flex-direction: column; justify-content: center; line-height: 1;">
+                    <span style="font-family: 'Playfair Display', serif; font-weight: 700; font-size: 1.15rem; letter-spacing: 1.5px; text-transform: uppercase;">Wedding</span>
+                    <span style="font-family: 'Lora', serif; font-weight: 400; font-style: italic; font-size: 0.7rem; letter-spacing: 4px; color: var(--accent-primary, #C8A96A); margin-top: 3px;">STUDIO</span>
+                </div>
+            </a>
                     <p>Editorial wedding photography and cinematic videography capturing authentic love stories. Creating timeless memories with elegant artistry.</p>
                     <div class="footer-socials" style="margin-top: 1.5rem; display: flex; gap: 0.75rem;">
                         <a href="#" class="social-icon" aria-label="Instagram">
