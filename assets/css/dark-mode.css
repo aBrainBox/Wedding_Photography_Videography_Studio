@@ -45,3 +45,8 @@ body.dark-mode .icon-btn:hover {
 body.dark-mode .step-dot {
     background: rgba(0,0,0,0.1);
 }
+
+body.dark-mode .enquire-form-group input,
+body.dark-mode .enquire-form-group select {
+    color-scheme: light;
+}

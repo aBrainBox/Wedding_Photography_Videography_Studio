@@ -3135,6 +3135,7 @@ img { border: 1px solid var(--border-color); border-radius: 4px; padding: 4px; }
     transition: border-color 0.3s ease;
     font-family: inherit;
     font-size: 1rem;
+    color-scheme: dark;
 }
 
 .enquire-form-group input:focus, 
